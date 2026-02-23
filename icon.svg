@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128">
+  <rect width="128" height="128" fill="#1a1a2e"/>
+  <text x="64" y="55" font-family="monospace" font-size="14" fill="#888" text-anchor="middle">THE</text>
+  <text x="64" y="80" font-family="monospace" font-size="18" fill="#cc4444" text-anchor="middle">GRIEVING</text>
+  <circle cx="64" cy="100" r="3" fill="#444" opacity="0.6"/>
+</svg>

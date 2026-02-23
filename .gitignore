@@ -1,0 +1,21 @@
+# Godot 4 ignores
+.godot/
+*.import
+export_presets.cfg
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Build outputs
+build/
+export/
+*.pck
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
